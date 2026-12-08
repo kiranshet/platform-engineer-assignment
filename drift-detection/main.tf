@@ -4,4 +4,3 @@ locals {
 
   drift_status = local.drift_detected ? "DRIFT DETECTED — instance AMI does not match approved image. Repave required." : "No drift detected — instance is running the approved image"
 }
-

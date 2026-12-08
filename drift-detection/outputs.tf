@@ -8,4 +8,3 @@ output "drift_status" {
   description = "Human-readable AMI drift detection status"
   value       = local.drift_status
 }
-

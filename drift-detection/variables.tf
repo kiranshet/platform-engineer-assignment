@@ -8,4 +8,3 @@ variable "approved_ami_id" {
   description = "The latest approved AMI ID from the Golden Image registry"
   type        = string
 }
-
