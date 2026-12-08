@@ -60,4 +60,3 @@ Terraform validation fails if an unsupported environment is provided.
 - The supplied AMI must be valid in the selected AWS region.
 - The module does not create VPCs, subnets, or security groups.
 - The EC2 instance uses the networking defaults of the AWS provider unless additional configuration is supplied.
-

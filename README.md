@@ -110,4 +110,3 @@ All Task 2 test scenarios returned the expected outputs.
 ## Security
 
 No AWS credentials, account IDs, or sensitive information are included in this repository.
-
